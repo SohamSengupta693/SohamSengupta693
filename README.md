@@ -1,4 +1,10 @@
-## Hi there 👋
+<h1>Hey, I'm Soham Sengupta</h1>
+
+<h2>Aspiring Software Engineer | B.Tech CSBS Student | Backend Development Enthusiast</h2>
+
+<p>I'm a Computer Science and Business Systems undergraduate passionate about building practical software solutions, exploring backend technologies, and continuously improving my problem-solving skills.<br>
+
+I enjoy turning ideas into functional applications, understanding how things work behind the scenes, and learning technologies that help me become a better software engineer.</p>
 
 <!--
 **SohamSengupta693/SohamSengupta693** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
